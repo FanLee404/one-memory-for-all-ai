@@ -1,0 +1,23 @@
+# 隐私与二进制：永不进 Git
+*扫描件*/
+*证件*/
+*private*/
+*secret*
+*.pem
+*.key
+.env
+.env.*
+credentials*
+# 图片与大文件留云盘，Git 只做文本镜像
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.gif
+*.mp4
+*.mov
+*.zip
+*.pdf
+# 系统文件
+.DS_Store
+Thumbs.db
