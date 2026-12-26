@@ -1,5 +1,7 @@
 # SI Memory Template · 多 AI 共用一份外部记忆（完整教程）
 
+**中文** | [English](README.en.md)
+
 > One shared external memory for all your AI assistants — plain Markdown, owned by you.
 > 让你的所有 AI 助手共用同一份外部记忆：纯 Markdown，归你所有，换工具不丢记忆。
 
